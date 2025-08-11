@@ -1,0 +1,20 @@
+# Ambiente virtual
+venv/
+.env
+
+# Arquivos Python compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações do VSCode/PyCharm
+.vscode/
+.idea/
+
+# Cache do pip
+pip-wheel-metadata/
